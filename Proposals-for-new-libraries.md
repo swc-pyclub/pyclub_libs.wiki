@@ -5,6 +5,9 @@
 		* [Concept One: Automatic generation of GUIs](#concept-one-automatic-generation-of-guis)
 		* [Concept Two: Two way communication between GUI elements and script text](#concept-two-two-way-communication-between-gui-elements-and-script-text)
 
+**Note about the TOC:**
+After any update of this page you can automatically generate the above TOC by installing the following [GreaseMonkey TOC script](moz-extension://3816cc33-7b20-4abe-b0c1-e5a2403894b4/src/content/install-dialog.html?%7B%22downloadUrl%22%3A%22http%3A//tomancaklab.github.io/gfm-add-toc.user.js%22%2C%22excludes%22%3A%5B%5D%2C%22grants%22%3A%5B%22none%22%5D%2C%22includes%22%3A%5B%22http%3A//github.com/*/wiki/*/_edit*%22%2C%22https%3A//github.com/*/wiki/*/_edit*%22%5D%2C%22matches%22%3A%5B%5D%2C%22name%22%3A%22Add%20a%20%5C%22TOC%5C%22%20button%20to%20GitHub%20wiki%20pages%22%2C%22namespace%22%3A%22tomancaklab%22%2C%22requireUrls%22%3A%5B%5D%2C%22resourceUrls%22%3A%7B%7D%2C%22runAt%22%3A%22end%22%7D).
+Check midway down this [page](https://github.com/isaacs/github/issues/215) to see how to do this.
 
 # Ideas and proposals
 
